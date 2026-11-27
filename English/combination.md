@@ -991,3 +991,61 @@ rival [ˈraɪvl] v. 竞争，n. 对手
 
 
 <span style="color: red;">助记：pet = seek 寻求，争取</span>
+
+
+
+
+
+# superior to 优于
+
+
+
+superior [suːˈpɪriər] a. 优越的，n. 上级
+
+supreme [suːˈpriːm] a. 最高的，至高无上的
+
+inferior [ɪnˈfɪriər] a. 下级的，n. 下级
+
+
+
+
+
+# career prospect 职业前景
+
+
+
+career [kəˈrɪr] n. 职业
+
+prospective [prəˈspektɪv] a. 未来的，预期的
+
+spectacle [ˈspektəkl] n. 奇观，壮观
+
+miracle [ˈmɪrəkl] n. 奇迹
+
+
+
+
+
+# grasp the opportunity 抓住机会
+
+
+
+grasp [ɡræsp] v. 抓住
+
+grab [ɡræb] v. 抓住
+
+opportunity [ˌɑːpərˈtuːnəti] n. 机会
+
+
+
+
+
+# commitment and devotion 承诺与奉献
+
+
+
+commitment [kəˈmɪtmənt] n. 承诺
+
+commit [kəˈmɪt] v. 提交，犯罪
+
+devotion [dɪˈvoʊʃn] n. 奉献，挚爱，忠诚，专心，热心
