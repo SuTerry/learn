@@ -1049,3 +1049,33 @@ commitment [kəˈmɪtmənt] n. 承诺
 commit [kəˈmɪt] v. 提交，犯罪
 
 devotion [dɪˈvoʊʃn] n. 奉献，挚爱，忠诚，专心，热心
+
+devote [dɪˈvoʊt] v. 奉献
+
+dedicate [ˈdedɪkeɪt] v. 奉献，献身
+
+delicate [ˈdelɪkət] a. 微妙的，脆弱的
+
+obligation [ˌɑːblɪˈɡeɪʃn] n. 义务
+
+oblige [əˈblaɪdʒ] v.强迫，效劳
+
+
+
+
+
+# have a good command of 掌握
+
+
+
+command [kəˈmænd] v. 命令
+
+specialize [ˈspeʃəlaɪz] v. 专门从事，专攻
+
+expert [ˈekspɜːrt] n. 专家
+
+salary [ˈsæləri] n. 薪水
+
+wage [weɪdʒ] n. 工资
+
+bonus [ˈboʊnəs] n. 奖金，红利
