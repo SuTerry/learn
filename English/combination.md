@@ -1079,3 +1079,31 @@ salary [ˈsæləri] n. 薪水
 wage [weɪdʒ] n. 工资
 
 bonus [ˈboʊnəs] n. 奖金，红利
+
+insurance [ɪnˈʃʊrəns] n. 保险
+
+
+
+
+
+# select the superior and eliminate the inferior 优胜劣汰
+
+
+
+eliminate [ɪˈlɪmɪneɪt] v. 淘汰，消除
+
+survival of the fittest [sərˈvaɪvl əv ðə ˈfɪtəst] 适者生存
+
+fittest [ˈfɪtəst] a. 适合的，恰当的
+
+discharge [dɪsˈtʃɑːrdʒ] v. 排放，解雇，发射，卸货
+
+dismiss [dɪsˈmɪs] v. 不再考虑，解雇
+
+transmission [trænzˈmɪʃn] n. 传送，传输
+
+emission [iˈmɪʃn] n. 排放
+
+
+
+<span style="color: red;">助记：miss = send 发送</span>
