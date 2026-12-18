@@ -1104,6 +1104,54 @@ transmission [trænzˈmɪʃn] n. 传送，传输
 
 emission [iˈmɪʃn] n. 排放
 
+resign [rɪˈzaɪn] v. 辞职
+
 
 
 <span style="color: red;">助记：miss = send 发送</span>
+
+
+
+
+
+# entertainment industry 娱乐业
+
+
+
+entertain [ˌentərˈteɪn] v. 热情款待
+
+entertainment [ˌentərˈteɪnmənt] n. 娱乐，消遣
+
+recreation [ˌriːkriˈeɪʃn] n. 娱乐
+
+industry [ˈɪndəstri] n. 工业，行业
+
+
+
+
+
+# suspense thriller 悬疑惊悚片
+
+
+
+suspense [səˈspens] n. 悬念，悬而未决
+
+thrill [θrɪl] n. 兴奋，激动，v. 使战栗
+
+thriller [ˈθrɪlər] n. 惊悚片
+
+thrilling [ˈθrɪlɪŋ] a. 令人兴奋的，惊心动魄的
+
+thrilled [θrɪld] a. 非常兴奋的
+
+
+
+
+
+# science fiction 科幻小说
+
+
+
+fiction [ˈfɪkʃn] n. 小说
+
+friction [ˈfrɪkʃn] n. 摩擦，冲突
