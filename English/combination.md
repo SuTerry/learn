@@ -1155,3 +1155,51 @@ thrilled [θrɪld] a. 非常兴奋的
 fiction [ˈfɪkʃn] n. 小说
 
 friction [ˈfrɪkʃn] n. 摩擦，冲突
+
+comedy [ˈkɑːmədi] n. 喜剧
+
+documentary [ˌdɑːkjuˈmentri] n. 纪录片
+
+disastrous [dɪˈzæstrəs] a. 灾难性
+
+accident [ˈæksɪdənt] n. 事故
+
+disastrous accident [dɪˈzæstrəs ˈæksɪdənt] 灾难性事故
+
+
+
+
+
+# drama queen 戏精
+
+
+
+drama [ˈdrɑːmə] v. 戏剧
+
+dramatic [drəˈmætɪk] a. 戏剧的
+
+queen [kwiːn] n. 女王，王后
+
+impact [ˈɪmpækt ] n. 影响
+
+dramatic impact [drəˈmætɪk ˈɪmpækt] 戏剧性的影响，巨大的影响
+
+shift [ʃɪft] v./n. 转移
+
+dramatic shift [drəˈmætɪk ʃɪft] 巨变，重大改变
+
+rehearse [rɪˈhɜːrs] v. 排练
+
+rehearsal [rɪˈhɜːrsl] n. 排练
+
+
+
+
+
+# animated cartoon 卡通片
+
+
+
+animated [ˈænɪmeɪtɪd] a. 有生气的
+
+cartoon [kɑːrˈtuːn] n. 漫画，动画片
