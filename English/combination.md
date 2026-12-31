@@ -1,4 +1,4 @@
-# physical appearance 外貌
+# sphysical appearance 外貌
 
 
 
@@ -1203,3 +1203,25 @@ rehearsal [rɪˈhɜːrsl] n. 排练
 animated [ˈænɪmeɪtɪd] a. 有生气的
 
 cartoon [kɑːrˈtuːn] n. 漫画，动画片
+
+literary [ˈlɪtəreri] a. 爱好文学的
+
+literature [ˈlɪtrətʃər] n. 文学
+
+literate [ˈlɪtərət] a. 识字的，n. 识字的人
+
+illiterate [ɪˈlɪtərət] a./n. 文盲
+
+literal [ˈlɪtərəl] a. 字面上的
+
+gangster [ˈɡæŋstər] n. 土匪，匪徒
+
+robber [ˈrɑːbər] n. 强盗
+
+burglar [ˈbɜːrɡlər] n. 窃贼
+
+pirate [ˈpaɪrət] n. 海盗
+
+
+
+<span style="color: red;">助记：liter = letter 信</span>
